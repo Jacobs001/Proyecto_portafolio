@@ -25,3 +25,12 @@ table, td, th{
     padding: 8px;
     margin-top:5px;
 }
+body{
+    background-color: #6d6d6d;
+}
+.tarjeta {
+    border: 1px solid #5b5b5b;
+    box-shadow: 1px 2px 4px black;
+    border-radius: 10px;
+  }
+  
